@@ -35,7 +35,7 @@ serde = { version = "1.0", features = ["derive"] }
 serde_yaml = "0.9"
 pulldown-cmark = "0.13.0"
 clap = { version = "4.0", features = ["derive"] }
-walkdir = "2.3"
+walkdir = "3.0"
 chrono = { version = "0.4", features = ["serde"] }
 tera = "1.20"
 toml = "0.9.5"
